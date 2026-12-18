@@ -1,3 +1,4 @@
+- DSD is a Maryland-based veteran-owned small business specializing in data quality assurance, analytical research, technical documentation and decision-support reporting. We help organizations assess the accuracy, consistency, completeness and usability of their data to support informed operational and strategic decisions.
 - 👋 We can help your organization in understanding and utilizing data models. Exceptional data models improve outcomes.  
 - 👀 We teach you how to utilize statistics and AI-ML based on your data.
 - 🌱 We review computer science and data courses for technical accuracy, test code examples, and check whether exercises measure what students are supposed to learn. 
