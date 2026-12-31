@@ -1,14 +1,14 @@
-- DSD is a Maryland-based veteran-owned small business specializing in data quality assurance, analytical research, technical documentation and decision-support reporting. We help organizations assess the accuracy, consistency, completeness and usability of their data to support informed operational and strategic decisions.
+-  DSD is a Maryland-based veteran-owned small business specializing in data quality assurance, analytical research, technical documentation and decision-support reporting.
+-  We help organizations assess the accuracy, consistency, completeness and usability of their data to support informed operational and strategic decisions.
 - 👋 We can help your organization in understanding and utilizing data models. Exceptional data models improve outcomes.  
 - 👀 We teach you how to utilize statistics and AI-ML based on your data.
+- 🌱 DSD makes your data course better. We test your lessons, validate your code, and help your students learn.
 - 🌱 We review computer science and data courses for technical accuracy, test code examples, and check whether exercises measure what students are supposed to learn. 
 - 🌱 We write technical documentation that helps users set up, use, and troubleshoot software.
-- 👀 We verify data and AI-generated results before organizations rely on them.
+- 👀 We verify data and AI agents, AI-generated results and AI-workflows before organizations rely on them.
 - 👽 Data Visualization, Data Integration, Data Engineering, and Advanced Analytics are tools for everyone.
 - 👉 “The best business answers through data science — no PhD required."
 - 🌱 Let us assist you in analyzing data using R, Python and SQL in order to gain valuable insights.
 - 💞️ Machine learning (ML) plus AI have the potential to be tools utilized in data cleaning, statistical analysis and data models in order to inform strategy.
 - 📫 Reach out: millerauthor@datascientistdude.com for problem solving.
-- 🏍️💨Discover us at : https://datascientistdude.medium.com/ and https://datascientistdude.substack.com/
-- 😄 Dad Joke of the day: The train conductor tried to charge me extra for telling dad jokes during my commute, I told him "that's not fare."
-- 😄 Bonus Dad Joke: I only know 25 letters of the alphabet. I don't know y.
+- 🏍️💨Discover us at : https://datascientistdude.medium.com/ and https://datascientistdude.substack.com
